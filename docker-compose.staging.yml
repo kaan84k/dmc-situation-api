@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  web:
+    image: ghcr.io/${GHCR_REPO:-owner/dmc-api}:latest
+    restart: always
+    environment:
+      - PORT=8000
+      # - DATABASE_URL=postgresql+psycopg2://user:pass@db:5432/dmc
+    ports:
+      - "8000:8000"
